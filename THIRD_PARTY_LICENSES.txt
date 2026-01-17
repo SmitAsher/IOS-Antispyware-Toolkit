@@ -1,0 +1,26 @@
+THIRD-PARTY SOFTWARE NOTICES AND LICENSES
+
+This software includes third-party software components. The following is a list of these components and their respective licenses.
+
+1. PySide6 (Qt for Python)
+   - License: LGPLv3 (GNU Lesser General Public License version 3)
+   - Usage: Dynamically linked.
+   - Source Code: https://www.qt.io/qt-for-python
+   - Note: This application dynamically links to the unmodified PySide6 libraries provided by The Qt Company. You may replace the Qt libraries with your own compatible versions.
+
+2. fpdf2
+   - License: LGPLv3
+   - Usage: Dynamically linked (Python import).
+   - Source Code: https://github.com/py-pdf/fpdf2
+
+3. libimobiledevice / python-libimobiledevice
+   - License: LGPLv2.1
+   - Usage: External system dependency / Dynamically linked bindings.
+   - Source Code: https://libimobiledevice.org/
+
+--------------------------------------------------------------------------------
+
+GNU LESSER GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+(Full text of LGPLv3 is available at https://www.gnu.org/licenses/lgpl-3.0.txt)
